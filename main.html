@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Grano IT Web</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="navbar-content">
+            <h1 class="navbar-brand">
+                <i class="fas fa-code"></i>
+                Grano IT Web - Dashboard
+            </h1>
+            <div class="navbar-menu">
+                <span id="userGreeting" class="user-greeting"></span>
+                <button id="logoutBtn" class="btn btn-secondary btn-small">Logout</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="dashboard">
+            <div class="dashboard-header">
+                <h2>Welcome to Your Dashboard</h2>
+                <p>You are now logged in</p>
+            </div>
+
+            <div class="dashboard-content">
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fas fa-user-circle"></i>
+                        <h3>Profile Information</h3>
+                    </div>
+                    <div class="profile-info">
+                        <p><strong>Name:</strong> <span id="profileName"></span></p>
+                        <p><strong>Email:</strong> <span id="profileEmail"></span></p>
+                        <p><strong>Member Since:</strong> <span id="memberSince"></span></p>
+                        <p><strong>Account Status:</strong> <span class="badge badge-active">Active</span></p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Quick Stats</h3>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <p class="stat-number">100</p>
+                            <p class="stat-label">Total Users</p>
+                        </div>
+                        <div class="stat-item">
+                            <p class="stat-number">25</p>
+                            <p class="stat-label">Active Sessions</p>
+                        </div>
+                        <div class="stat-item">
+                            <p class="stat-number">99.9%</p>
+                            <p class="stat-label">Uptime</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Recent Activity</h3>
+                    <ul class="activity-list">
+                        <li>Logged in successfully</li>
+                        <li>Viewed dashboard</li>
+                        <li>Account created</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
